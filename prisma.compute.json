@@ -1,0 +1,11 @@
+{
+  "region": "eu-central-1",
+  "app": {
+    "name": "acme-dashboard",
+    "framework": "nextjs",
+    "httpPort": 3000,
+    "build": {
+      "command": "next build"
+    }
+  }
+}
